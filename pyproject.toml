@@ -38,7 +38,7 @@ dev = [
     "pytest-mock",
     "pytest-randomly",
     "poethepoet",
-    "pyrefly>=1.1.1",
+    "pyrefly>=1.2.0",
 ]
 # 出自包含 binary: ./scripts/build-release.sh
 freeze = ["pyinstaller>=6.0,<7"]
